@@ -1,7 +1,4 @@
 Welcome to the FAN-wiki wiki!
 
-CLA policy
-
-Governance
-
-Code of conduct
+http://www.flexiblepower.org/
+http://powermatcher.org/
