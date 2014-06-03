@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Introduction]]
 - [[Code of conduct]]
 - [[Contributor licence agreement]]
 - [[Processes]]  
