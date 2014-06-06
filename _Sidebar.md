@@ -5,5 +5,5 @@
   - [[On boarding process]]
   - [[Code review process]]
   - [[Test process]]
-- [[Communication channals]]
+- [[Communication channels]]
 - [[Technical development guidelines]]
