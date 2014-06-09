@@ -54,7 +54,8 @@ We are a meritocracy; we delegate decision making, governance and leadership fro
 Nominations to the boards and councils are at the discretion of the Community Council, however the Community Council will seek the input of the community before confirming appointments.
 
 Leadership is not an award, right, or title; it is a privilege, a responsibility and a mandate. A leader will only retain their authority as long as they retain the support of those who delegated that authority to them.
-We value discussion, data and decisiveness
+
+##We value discussion, data and decisiveness
 
 We gather opinions, data and commitments from concerned parties before taking a decision. We expect leaders to help teams come to a decision in a reasonable time, to seek guidance or be willing to take the decision themselves when consensus is lacking, and to take responsibility for implementation.
 
@@ -65,12 +66,14 @@ We recognise that the project works better when we trust the teams closest to a 
 ##Open meritocracy
 
 We invite anybody, from any company, to participate in any aspect of the project. Our community is open, and any responsibility can be carried by any contributor who demonstrates the required capacity and competence.
-Teamwork
+
+##Teamwork
 
 A leader's foremost goal is the success of the team.
 
 "A virtuoso is judged by their actions; a leader is judged by the actions of their team." A leader knows when to act and when to step back. They know when to delegate work, and when to take it upon themselves.
-Credit
+
+##Credit
 
 A good leader does not seek the limelight, but celebrates team members for the work they do. Leaders may be more visible than members of the team, good ones use that visibility to highlight the great work of others.
 Courage and considerateness
