@@ -86,4 +86,4 @@ When in doubt, ask for a second opinion. Perceived conflicts of interest are imp
 This Code is not exhaustive or complete. It is not a rulebook; it serves to distil our common understanding of a collaborative, shared environment and goals. We expect it to be followed in spirit as much as in the letter.
 
 
-_This code of Conduct is based on the [Ubuntu code of conduct](http://www.ubuntu.com/about/about-ubuntu/conduct). The Code of Conduct is licensed under the Creative Commons Attribution-Share Alike 3.0 license. _
+_ This code of Conduct is based on the [Ubuntu code of conduct](http://www.ubuntu.com/about/about-ubuntu/conduct). The Code of Conduct is licensed under the Creative Commons Attribution-Share Alike 3.0 license. _
