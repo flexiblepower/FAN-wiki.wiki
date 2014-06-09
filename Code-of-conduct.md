@@ -1,4 +1,4 @@
-Community
+#Community
 
 We want a productive, happy and agile community that can welcome new ideas in a complex field, improve every process every year, and foster collaboration between groups with very different needs, interests and skills.
 
@@ -8,7 +8,6 @@ The Code of Conduct governs how we behave in public or in private whenever the p
 We strive to:
 
 ## Be considerate
-
 Our work will be used by other people, and we in turn will depend on the work of others. Any decision we take will affect users and colleagues, and we should consider them when making decisions.
 
 ## Be respectful
