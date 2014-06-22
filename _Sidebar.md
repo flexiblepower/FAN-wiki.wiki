@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Code of conduct]]
 - [[Contributor licence agreement]]
+- [[Governance]]
 - [[Processes]]  
   - [[On boarding process]]
   - [[Code review process]]
