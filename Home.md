@@ -5,5 +5,5 @@ This wiki can be used for general/community items that can be applied to all the
 PowerMatcher website:
  - http://powermatcher.org/
 
-FAN foundation website (founder):
+FAN foundation website (project founder):
  - http://www.flexiblepower.org/
