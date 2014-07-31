@@ -7,3 +7,7 @@ If you wish to contribute content to this project, each Contribution You Submit 
 4. You understand and agree that your contributions are public, and that a record of the contribution (including all personal information You submit with it, including Your sign-off) is maintained indefinitely and may be redistributed consistent with the license(s) involved.
 
 Source: https://hub.jazz.net/project/spirit/ExampleCLA/overview
+
+1. test
+1. testes
+1. setse
