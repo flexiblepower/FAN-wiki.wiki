@@ -1,0 +1,1 @@
+The help new community members to get started. Some processes are in place. The goal of the processes is to keep them as easy as possible and only when needed.
