@@ -6,5 +6,7 @@
   - [[On boarding process]]
   - [[Code review process]]
   - [[Test process]]
+  - [[Bug tracking process]]
+  - [[New features process]]
 - [[Communication channels]]
 - [[Technical development guidelines]]
