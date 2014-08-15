@@ -11,4 +11,4 @@ All processes should be reviewed every year.
 Decisions about goals, ambitions, focus points within the community.
 
 # Elections
-When people people like to join the board for the first time. Elections will be organised. Tthe board will be elected for 2 years.
+When people people like to join the board for the first time. Elections will be organised. The board will be elected for 2 years.
