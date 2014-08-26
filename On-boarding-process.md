@@ -1,0 +1,1 @@
+If you join us on github. Make sure that you have set your real-name and the company you work for (if you contribute during work time).
