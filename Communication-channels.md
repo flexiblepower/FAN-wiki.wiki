@@ -10,5 +10,8 @@ Project related questions can be asked in a specific branch (Github issues).
 # Feature requests
 Add an issue to the related repository (label it as enchancement).
 
+# Website
+The PowerMatcher website is built with Github Pages and can be found in gh-pages branch. If you like to add things or if you want to make changes.  You can fork the website and send in pull requests. If you discus the changes first, there is a higher change of pull-request acceptance.
+
 # FAN related questions
 E-mail to info [at] flexiblepower.org
