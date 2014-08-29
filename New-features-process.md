@@ -1,4 +1,5 @@
 [DRAFT]
+
 1. If there is a need for a new feature, add it as issue to the correct repository (label it as enchanement). Please give a prober discription about the problem and the potential feature.
 
 2. A developer can pick up the work and start working on it on voluntary base. If you need this feature and you have the money to pay for it, you can hire a developer (e.g. one of the FAN partners) and let the developer work on it.
