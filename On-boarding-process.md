@@ -1,4 +1,5 @@
 [DRAFT]
+
 1. Make yourself comfortable with the current software. 
 2. Read the documentation to get an idea how the software works (can be found on the wiki's)
 3. Look for an issue to solve. It might be easy to start with a bug. If you have questions, ask them on github as an issue.
