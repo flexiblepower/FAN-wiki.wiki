@@ -1,6 +1,6 @@
 [DRAFT]
 
-1. Find-out as much as possible about the bug. Please check on github if the bug is known. Look for logs, error messages etc. Report bugs using the following URL's:
+1. Find-out as much as possible about the bug. Please check on github if the bug is known. Look for logs, error messages etc. Report using following URL's and include as much as possible background on the bug:
  * [PowerMatcher bug report](https://github.com/flexiblepower/powermatcher/issues/new?title=Bug:My%20Title&body=**Steps%20to%20reproduce:**%0A%0A**What%20was%20expected:**%0A%0A**What%20Happened:**%0A%0A**PowerMatcher%20Version:**%0A%0A**Example:**%0A%0A**Other%20details:**)
  * [Powermatcher-Frontend bug report](https://github.com/flexiblepower/powermatcher-frontend/issues/new?title=Bug:My%20Title&body=**Steps%20to%20reproduce:**%0A%0A**What%20was%20expected:**%0A%0A**What%20Happened:**%0A%0A**Powermatcher-Frontend%20Version:**%0A%0A**Example:**%0A%0A**Other%20details:**)
  * [FPAI-core bug report](https://github.com/flexiblepower/fpai-core/issues/new?title=Bug:My%20Title&body=**Steps%20to%20reproduce:**%0A%0A**What%20was%20expected:**%0A%0A**What%20Happened:**%0A%0A**FPAI-core%20Version:**%0A%0A**Example:**%0A%0A**Other%20details:**)
