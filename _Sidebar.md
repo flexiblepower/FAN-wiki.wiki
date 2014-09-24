@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Code of conduct]]
-- [[Contributor licence agreement]]
+- [[Contributor license agreement]]
 - [[Governance]]
 - [[Processes]]  
   - [[On boarding process]]
