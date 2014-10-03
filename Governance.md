@@ -1,8 +1,16 @@
 [DRAFT] 
 A bit of governance is needed to make processes to work smooth. Their are currently 2 governance body's in the FAN projects. 
 
-#FAN workgroup core-compontents
-This workgroup is part of the FAN foundation and checks/reviews pull requests on the so called "FAN core". Is work-group is chosen by FAN members.
+#FAN work-group core-components
+This work-group is part of the FAN foundation and checks/reviews pull requests on the so called "FAN core". Is work-group is chosen by FAN members.
+
+Core-components have the following characteristics:
+* Major change or addition to current software (FPAI/PowerMatcher)
+* Major impact on protocols
+
+Non-core components
+* Bug fixes
+* Drivers
 
 #Community council
 This body takes care of all non-core related decisions if needed.
