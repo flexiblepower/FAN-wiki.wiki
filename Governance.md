@@ -16,7 +16,11 @@ Non-core components
 
 A member of this FAN work-group can decide if a FAN work-group review is needed.
 The FAN work-group consists of the following people:
+* Director FAN (Bert)
 * @alex254
+* 
+* 
+* 
 
 #Community council
 This body takes care of all non-core related decisions if needed.
