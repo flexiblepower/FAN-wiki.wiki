@@ -17,8 +17,7 @@ Project related questions can be asked in a specific branch (Github issues).
 * [FPAI-examples question](https://github.com/flexiblepower/fpai-examples/issues/new?title=Question:My%20Title&body)
 
 # Feature requests
-Add an issue to the related repository (a maintainer can label it as enhancement).
-* [PowerMatcher feature request](https://github.com/flexiblepower/powermatcher/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behaveior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
+[See new feature process](https://github.com/flexiblepower/FAN-wiki/wiki/New-features-process)
 
 # Website
 The website is the formal information channel of the community. The focus of the website is to attract users and developers. The PowerMatcher website is built with Github Pages and can be found in the flexiblepower.github.io repository. If you like to add things or if you want to make changes.  You can fork the website and send in pull requests. If you discus the changes first, there is a higher change of pull-request acceptance. The @flexiblepower/website-team takes care of pull requests.
