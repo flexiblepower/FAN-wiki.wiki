@@ -4,7 +4,7 @@ A bit of governance is needed to make processes to work smooth. Their are curren
 #FAN work-group core-components
 This work-group is part of the FAN foundation and checks/reviews pull requests on the so called "FAN core". Is work-group is chosen by FAN members.
 
-Core-components have the following characteristics:
+Core-components have the following characteristics (their is no strict line):
 * Major change or addition to current software (FPAI/PowerMatcher)
 * Major impact on PowerMatcher protocol
 
@@ -15,6 +15,8 @@ Non-core components
 * Configuration interfaces
 
 A member of this FAN work-group can decide if a FAN work-group review is needed.
+The FAN work-group consists of the following people:
+* @alex254
 
 #Community council
 This body takes care of all non-core related decisions if needed.
