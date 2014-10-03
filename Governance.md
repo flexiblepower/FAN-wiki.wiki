@@ -6,11 +6,15 @@ This work-group is part of the FAN foundation and checks/reviews pull requests o
 
 Core-components have the following characteristics:
 * Major change or addition to current software (FPAI/PowerMatcher)
-* Major impact on protocols
+* Major impact on PowerMatcher protocol
 
 Non-core components
 * Bug fixes
-* Drivers
+* Drivers/Agents
+* Remote management
+* Configuration interfaces
+
+A member of this FAN work-group can decide if a FAN work-group review is needed.
 
 #Community council
 This body takes care of all non-core related decisions if needed.
