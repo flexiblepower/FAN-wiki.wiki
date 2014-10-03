@@ -7,13 +7,14 @@ Fire na issues in the related repository. Please check if the bug is already rep
 General questions (related to all FAN projects) can be aksed at the FAN-wiki repository(Github issues).
 Project related questions can be asked in a specific branch (Github issues).
 
+* [General question](https://github.com/flexiblepower/FAN-wiki/issues/new?title=Question:My%20Title&body)
 * [PowerMatcher question](https://github.com/flexiblepower/powermatcher/issues/new?title=Question:My%20Title&body)
- * [Powermatcher-Frontend question](https://github.com/flexiblepower/powermatcher-frontend/issues/new?title=Question:My%20Title&body)
- * [FPAI-core question](https://github.com/flexiblepower/fpai-core/issues/new?title=Question:My%20Title&body)
- * [FPAI-devices question](https://github.com/flexiblepower/fpai-devices/issues/new?title=Question:My%20Title&body)
- * [FPAI-powermatcher question](https://github.com/flexiblepower/fpai-powermatcher/issues/new?title=Question:My%20Title&body)
- * [FPAI-shared-config question](https://github.com/flexiblepower/fpai-shared-config/issues/new?title=Question:My%20Title&body)
- * [FPAI-examples question](https://github.com/flexiblepower/fpai-examples/issues/new?title=Question:My%20Title&body)
+* [Powermatcher-Frontend question](https://github.com/flexiblepower/powermatcher-frontend/issues/new?title=Question:My%20Title&body)
+* [FPAI-core question](https://github.com/flexiblepower/fpai-core/issues/new?title=Question:My%20Title&body)
+* [FPAI-devices question](https://github.com/flexiblepower/fpai-devices/issues/new?title=Question:My%20Title&body)
+* [FPAI-powermatcher question](https://github.com/flexiblepower/fpai-powermatcher/issues/new?title=Question:My%20Title&body)
+* [FPAI-shared-config question](https://github.com/flexiblepower/fpai-shared-config/issues/new?title=Question:My%20Title&body)
+* [FPAI-examples question](https://github.com/flexiblepower/fpai-examples/issues/new?title=Question:My%20Title&body)
 
 # Feature requests
 Add an issue to the related repository (a maintainer can label it as enhancement).
