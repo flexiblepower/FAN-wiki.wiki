@@ -7,16 +7,16 @@ This workgroup is part of the FAN foundation and checks/reviews pull requests on
 #Community council
 This body takes care of all non-core related decisions if needed.
 
-**Responsible for the general governance 
+*Responsible for the general governance 
 Think about infrastructure, procedures, marketing etc.
 All processes should be reviewed every year.
 
-**Direction governance 
+*Direction governance 
 Decisions about goals, ambitions, focus points within the community.
 
 Most issues will be solved based on consensus. However, if a discussion takes to long or if their are multiple camps. The community council can fore a decision based on votes. The community council consist of 5 members. 1 council seat is permanently owned by the FAN. This helps to keep the community and FAN alignment.
 
-**Elections
+*Elections
 If the community grows; elections can be held to choose community council members.
 
 #Maintainers
