@@ -5,14 +5,20 @@ A bit of governance is needed to make processes to work smooth. Their are curren
 This work-group is part of the FAN foundation and checks/reviews pull requests on the so called "FAN core". Is work-group is chosen by FAN members.
 
 Core-components have the following characteristics (their is no strict line):
-* Major change or addition to current software (FPAI/PowerMatcher)
-* Major impact on PowerMatcher protocol
+•	Changes in the PowerMatcher protocol
+•	Changes in behaviour of PowerMatcher agents
+•	Changes in PowerMatcher cluster configuration
+•	Changes in the FPAI Energy Flexibility Interface (EFI)
+•	Changes in FPAI Application specifications
+•	Changes in FPAI remote management protocol
+
 
 Non-core components
-* Bug fixes
-* Drivers/Agents
-* Remote management
-* Configuration interfaces
+Minor changes, such as
+•	Bug fixes
+•	New or changed FPAI Apps
+•	PowerMatcher agents for specific appliances or objectives
+
 
 A member of this FAN work-group can decide if a FAN work-group review is needed.
 The FAN work-group consists of the following people:
