@@ -1,5 +1,4 @@
-[DRAFT]
-If you join us on github. Make sure that you have set your real name and the company you work for (if you contribute during work time). <fix this>
+If you join us on Github. You can set real name and the company you work for (if you like).
 
 1. Make yourself comfortable with the current software. 
 2. Read the documentation to get an idea how the software works (the documentation can be found on the wiki's), how the community works, legal stuff etc.
