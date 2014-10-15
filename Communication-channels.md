@@ -19,11 +19,16 @@ Project related questions can be asked in a specific branch (Github issues).
 # Feature requests
 [See new feature process](https://github.com/flexiblepower/FAN-wiki/wiki/New-features-process)
 
-# Website
+# Website & Twitter
 The website is the formal information channel of the community. The focus of the website is to attract users and developers. The PowerMatcher website is built with Github Pages and can be found in the flexiblepower.github.io repository. If you like to add things or if you want to make changes.  You can fork the website and send in pull requests. If you discus the changes first, there is a higher change of pull-request acceptance. The @flexiblepower/website-team takes care of pull requests.
 
-# Twitter
 [PowerMatcher twitter](https://twitter.com/PowerMatcher)
+
+Guidelines for Twitter and website:
+* Comply with the [Code of conduct]
+* Write in English
+* Only write about PowerMatcherSuite related content
+* FAN news can be used/re-posted with mention the original source (FAN)
 
 # FAN related questions
 E-mail to info [at] flexiblepower.org
