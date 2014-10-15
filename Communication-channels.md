@@ -27,7 +27,7 @@ The website is the formal information channel of the community. The focus of the
 Guidelines for Twitter and website:
 * Comply with the [[Code of conduct]]
 * Write in English
-* Only write about PowerMatcherSuite related content
+* Only write about PowerMatcherSuite related stuff
 * FAN news can be used/re-posted with mention the original source (FAN)
 
 # FAN related questions
