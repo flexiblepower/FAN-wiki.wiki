@@ -25,7 +25,7 @@ The website is the formal information channel of the community. The focus of the
 [PowerMatcher twitter](https://twitter.com/PowerMatcher)
 
 Guidelines for Twitter and website:
-* Comply with the [Code of conduct]
+* Comply with the [[Code of conduct]]
 * Write in English
 * Only write about PowerMatcherSuite related content
 * FAN news can be used/re-posted with mention the original source (FAN)
