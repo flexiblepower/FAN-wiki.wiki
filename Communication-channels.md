@@ -29,6 +29,7 @@ Guidelines for Twitter and website:
 * Write in English
 * Only write about PowerMatcherSuite related stuff
 * FAN news can be used/re-posted with mention the original source (FAN)
-
+* Follow the [Twitter best practices](https://support.twitter.com/articles/69214-rules-and-best-practices)
+ 
 # FAN related questions
 E-mail to info [at] flexiblepower.org
