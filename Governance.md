@@ -48,3 +48,4 @@ Maintainers take care of the software code in terms of accepting pull requests, 
 
 * Fpai-related: @wilcowijbrandi and @marcdejonge
 * Website-related: @sander3003
+* Twitter: @sander3003
