@@ -1,5 +1,3 @@
-[DRAFT -this is currently under discussion]
-
 To prevent legal issues we have this CLA in place (next to the Apache 2.0 Licence).
 
 If you wish to contribute content to this project, each Contribution You Submit now or in the future must comply with the following four commitments.
