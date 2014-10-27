@@ -1,4 +1,3 @@
-[DRAFT] 
 A bit of governance is needed to make processes to work smooth. Their are currently 2 governance body's in the FAN projects. 
 
 #FAN work-group core-components
