@@ -1,6 +1,6 @@
 Awesome of you to join us on Github! 
 
-Before you start; Please set your real name and, if the case, the company you work for. We like to maintain a transparent community.
+Before you start; please set your real name and, if the case, the company you work for. We like to maintain a transparent community.
 
 1. Make yourself comfortable with the current software. 
 2. Read the documentation to get an idea of how the software works (the documentation can be found on the wiki's), how the community works, legal stuff etc.
