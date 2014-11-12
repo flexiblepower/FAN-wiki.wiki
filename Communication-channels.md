@@ -30,6 +30,8 @@ Guidelines for Twitter and website:
 * Only write about PowerMatcherSuite related stuff
 * FAN news can be used/re-posted with mention the original source (FAN)
 * Follow the [Twitter best practices](https://support.twitter.com/articles/69214-rules-and-best-practices)
+
+If you upload a news item, you can add a image: 210x140 px.
  
 # FAN related questions
 E-mail to info [at] flexiblepower.org
