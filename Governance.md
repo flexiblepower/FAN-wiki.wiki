@@ -46,5 +46,6 @@ If the community grows; elections can be held to choose community council member
 Maintainers take care of the software code in terms of accepting pull requests, set-out tasks etc. The current maintainers are also part of the community council.
 
 * Fpai-related: @wilcowijbrandi and @marcdejonge
+* PowerMatcher related: @alex254
 * Website-related: @sander3003
 * Twitter: @sander3003
