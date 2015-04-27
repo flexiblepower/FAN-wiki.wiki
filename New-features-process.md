@@ -1,7 +1,6 @@
 1. If there is a need for a new feature, add it as issue to the correct repository. Please give a full description about the problem and the potential feature.
 
 * [PowerMatcher feature request](https://github.com/flexiblepower/powermatcher/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behavior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
-* [Powermatcher-Frontend feature request](https://github.com/flexiblepower/powermatcher-frontend/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behavior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
 * [FPAI-core feature request](https://github.com/flexiblepower/fpai-core/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behavior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
 * [FPAI-devices feature request](https://github.com/flexiblepower/fpai-devices/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behavior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
 * [FPAI-powermatcher feature request](https://github.com/flexiblepower/fpai-powermatcher/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behavior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
