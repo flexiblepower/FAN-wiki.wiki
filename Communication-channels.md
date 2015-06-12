@@ -12,8 +12,9 @@ Project related questions can be asked in a specific branch (Github issues).
 * [FPAI-core question](https://github.com/flexiblepower/fpai-core/issues/new?title=Question:My%20Title&body)
 * [FPAI-apps question](https://github.com/flexiblepower/fpai-apps/issues/new?title=Question:My%20Title&body)
 * [flexiblepower-base question](https://github.com/flexiblepower/flexiblepower-base/issues/new?title=Question:My%20Title&body)
-* [bundle-hub question](https://github.com/flexiblepower/bundle-hub/issues/new?title=Question:My%20Title&body)
+* [flexiblepower build tools question](https://github.com/flexiblepower/flexiblepower-build-tools/issues/new?title=Question:My%20Title&body)
 * [FPAI-examples question](https://github.com/flexiblepower/fpai-examples/issues/new?title=Question:My%20Title&body)
+* [bundle-hub question](https://github.com/flexiblepower/bundle-hub/issues/new?title=Question:My%20Title&body)
 
 # Feature requests
 [See new feature process](https://github.com/flexiblepower/FAN-wiki/wiki/New-features-process)
