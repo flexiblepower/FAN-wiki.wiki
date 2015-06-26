@@ -4,7 +4,7 @@ We choose the github issues feature for most of our communication. This keeps th
 Fire na issues in the related repository. Please check if the bug is already reported [See bugs process](https://github.com/flexiblepower/FAN-wiki/wiki/Bug-tracking-process).
 
 # Questions
-
+[See Questions](https://github.com/flexiblepower/FAN-wiki/wiki/Questions)
 
 # Feature requests
 [See new feature process](https://github.com/flexiblepower/FAN-wiki/wiki/New-features-process)
