@@ -7,5 +7,6 @@
   - [[Code review/test process]]
   - [[Bug tracking process]]
   - [[New features process]]
+  - [[Questions]]
 - [[Communication channels]]
 - [[Technical development guidelines]]
