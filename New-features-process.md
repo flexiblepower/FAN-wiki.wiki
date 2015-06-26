@@ -6,6 +6,7 @@
 * [Flexiblepower-base feature request](https://github.com/flexiblepower/flexiblepower-base/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behavior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
 * [Flexiblepower-build-tools feature request](https://github.com/flexiblepower/flexiblepower-build-tools/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behavior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
 * [FPAI-examples feature request](https://github.com/flexiblepower/fpai-examples/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behavior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
+* [Bundle-hub feature request](https://github.com/flexiblepower/bundle-hub/issues/new?title=Feature%20request:My%20Title&body=**Use%20case(s):**%0A%0A**Expected%20behavior:**%0A%0A**Motivation:**%0A%0A**Acceptance%20criteria:**)
 
 2. A developer can pick up the work and start working on it on voluntary base. If you need this feature and you have the money to pay for it, you can hire a developer (e.g. one of the FAN partners) and let the developer work on it. If FAN core components are involved, discuss your change first with a FAN partner.
 
