@@ -1,2 +1,2 @@
-Guidelines can be found in the repositories e.g.:
-https://github.com/flexiblepower/fpai-core/wiki/CodingConventions
+Guidelines can be found in the documentation:
+http://fpai-ci.sensorlab.tno.nl/builds/powermatcher-documentation/master/html/CodingConventions.html
